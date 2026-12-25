@@ -1,7 +1,7 @@
 {
-  "name": "Your Site Name",
-  "short_name": "Site",
-  "description": "A modern, accessible landing page template built with Next.js, Tailwind CSS, and TypeScript.",
+  "name": "yvanDev Portfolio",
+  "short_name": "yvanDev",
+  "description": "Yvan Wafo's modern, accessible developer and designer portfolio.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

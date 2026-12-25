@@ -5,7 +5,7 @@ const SKILLS = [
   "Design Systems",
   "Prototyping & Motion",
   "Frontend Development",
-  "backend Development",
+  "Backend Development",
   "TypeScript & React",
   "Interaction Design",
   "Performance Tuning",

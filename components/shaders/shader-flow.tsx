@@ -147,12 +147,12 @@ export function ShaderFlow(props: ShaderFlowProps): ReactNode {
         powerPreference: "high-performance",
       });
     } catch (err) {
-      console.warn("WebGL indisponible, ShaderFlow désactivé.", err);
+      console.warn("WebGL unavailable, ShaderFlow disabled.", err);
       return;
     }
     const gl = r.gl;
     if (!gl) {
-      console.warn("WebGL indisponible, ShaderFlow désactivé.");
+      console.warn("WebGL unavailable, ShaderFlow disabled.");
       return;
     }
     gl.canvas.style.width = "100%";
